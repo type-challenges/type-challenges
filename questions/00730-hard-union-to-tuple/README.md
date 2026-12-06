@@ -21,7 +21,7 @@ UnionToTuple<'any' | 'a'> // ['a','any'] | ['any','a'], which is incorrect
 ```
 
 
-And a union could collapes, which means some types could absorb (or be absorbed by) others and there is no way to prevent this absorption. See the following examples:
+And a union could collapse, which means some types could absorb (or be absorbed by) others and there is no way to prevent this absorption. See the following examples:
 ```ts
 Equal<UnionToTuple<any | 'a'>,       UnionToTuple<any>>         // will always be a true
 Equal<UnionToTuple<unknown | 'a'>,   UnionToTuple<unknown>>     // will always be a true
