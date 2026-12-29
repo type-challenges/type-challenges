@@ -1,7 +1,9 @@
 import type { Equal, Expect } from '@type-challenges/utils'
 
-const curried1 = DynamicParamsCurrying((a: string, b: number, c: boolean) => true)
-const curried2 = DynamicParamsCurrying((a: string, b: number, c: boolean, d: boolean, e: boolean, f: string, g: boolean) => true)
+const curried1 = DynamicParamsCurrying((a: string, b: number, c: boolean) =>
+  [a, b, c].every(Boolean))
+const curried2 = DynamicParamsCurrying((a: string, b: number, c: boolean, d: boolean, e: boolean, f: string, g: boolean) =>
+  [a, b, c, d, e, f, g].every(Boolean))
 
 const curried1Return1 = curried1('123')(123)(true)
 const curried1Return2 = curried1('123', 123)(false)
