@@ -47,7 +47,7 @@ Você também pode usar algumas bibliotecas de utilitários de tipos existentes,
 
 > 🔥 Comece o desafio no *playground* do [TypeScript](https://www.typescriptlang.org/play?install-plugin=%40type-challenges%2Fplayground-plugin)
 
-> 🚀 Comece o desafio localmente [em sua IDE ou editor de texto com suporte para TypeScript](#play-locally)
+> 🚀 Comece o desafio localmente [em sua IDE ou editor de texto com suporte para TypeScript](#execute-localmente)
 
 > ⚡️ Comece o desafio no [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=YRM.type-challenges)
 
